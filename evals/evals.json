@@ -1,0 +1,23 @@
+{
+  "skill_name": "wechat-wecom-macos-clones",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Mac 上企业微信分身能打开扫码页，但是登录之后会把原版企业微信挤掉，帮我修到两个能同时登录。",
+      "expected_output": "Diagnoses WeCom login collision, avoids repeating Automator-only launchers, uses same-length internal identity isolation when needed, and validates original plus clone processes and containers.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "微信双开没生效，桌面分身点了没反应。本机有 /Applications/WeChat.app，直接帮我做能用的。",
+      "expected_output": "Checks actual app path, explains why shell launchers may fail, builds a full WeChat app clone, signs it, and verifies a separate process and container.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "企业微信分身启动后 GPU process exited unexpectedly，Network service crashed，继续修。",
+      "expected_output": "Recognizes over-aggressive internal helper identity changes, restores CEF helper compatibility/JIT entitlements, and narrows changes to identity isolation without breaking Chromium helpers.",
+      "files": []
+    }
+  ]
+}
