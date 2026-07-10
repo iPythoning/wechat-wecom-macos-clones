@@ -22,3 +22,7 @@ Copy `skills/wechat-wecom-macos-clones` into your local skills directory, or ins
 ## Safety
 
 This skill is local-only. It does not download third-party multi-open tools, does not modify the original apps in `/Applications`, and does not bypass service-side account policy.
+
+## Support
+
+[![Buy me a coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=dayongfan&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/dayongfan)
